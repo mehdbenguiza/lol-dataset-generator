@@ -51,7 +51,7 @@ The generated CSV is structured for immediate use in frameworks like Pandas, Sci
 ```bash
 # 1. Clone the repository
 git clone https://github.com/mehdbenguiza/lol-dataset-generator.git
-cd lol-dataset-generator/lol_dataset
+cd lol-dataset-generator
 
 # 2. Create a virtual environment
 python -m venv venv
